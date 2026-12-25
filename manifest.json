@@ -4,17 +4,25 @@
       "bytes": 137343,
       "sha256": "2e2cb70eac22adce3b2ad881311dcd5baca0a7b366947c4d49b114f1ae490057"
     },
+    "ewald_checks.json": {
+      "bytes": 2706,
+      "sha256": "b380ff2c53d70d47fd4889b66d121e94231e1499693cb06f1563756b010cb494"
+    },
     "pde_checks.json": {
       "bytes": 1562,
       "sha256": "3a810292b3c3906d45c9f0d1daa258c27da46dc721df0d604d2a20b3976a04cb"
+    },
+    "periodic_ewald.json": {
+      "bytes": 209548,
+      "sha256": "5aa9b3b7474ae60ae294da4d0feaab1cdbdafce49a67612e58656dd8923cabc4"
     },
     "solve.cpp.gz": {
       "bytes": 2965,
       "sha256": "d9478f42f98c0e63c9fa886cc51b4e6ae424b42611cdb6bd1bce23251230cc7f"
     },
     "solve_fixed.cpp.gz": {
-      "bytes": 13455,
-      "sha256": "73901bb8f9775825b9c69907001cd9548dbececb4f799d3c68f28a6c522ca482"
+      "bytes": 20007,
+      "sha256": "2633735334aa54c195ffb6f355fdc78b94637f4703aad017b4c38f4aba1ec454"
     },
     "suite1_ablation.json": {
       "bytes": 179542,
