@@ -5,28 +5,32 @@
       "sha256": "2e2cb70eac22adce3b2ad881311dcd5baca0a7b366947c4d49b114f1ae490057"
     },
     "pde_checks.json": {
-      "bytes": 1524,
-      "sha256": "57d565eb8b94de8c8c960023c6b8533880db15f9a67a32caa4703d1e1db4ea95"
+      "bytes": 1562,
+      "sha256": "3a810292b3c3906d45c9f0d1daa258c27da46dc721df0d604d2a20b3976a04cb"
     },
     "solve.cpp.gz": {
       "bytes": 2965,
       "sha256": "d9478f42f98c0e63c9fa886cc51b4e6ae424b42611cdb6bd1bce23251230cc7f"
     },
     "solve_fixed.cpp.gz": {
-      "bytes": 11939,
-      "sha256": "23e0164ac0c285b8bf70900fd644014e0bdfa7dfb45883ece70524786bb93b9f"
+      "bytes": 13455,
+      "sha256": "73901bb8f9775825b9c69907001cd9548dbececb4f799d3c68f28a6c522ca482"
     },
     "suite1_ablation.json": {
-      "bytes": 132169,
-      "sha256": "97b0e52884c58ff08b0be2f0b64fbf966f36fc439bd54ab972e1bf552daa6d1f"
+      "bytes": 179542,
+      "sha256": "69864d14c9b348ff040de626939ed19d8998415d32cfce23e7b0ef5bd86488c6"
     },
     "suite2_confinement.json": {
-      "bytes": 132683,
-      "sha256": "2e76831131918c3fdae5747dc32497d66047e8db572fa42142afe999d23f45c3"
+      "bytes": 180658,
+      "sha256": "c6aa6548879ba1ec2e9b522dcce6fa09ce31ab1b5620ed31a04382705e4b59c8"
+    },
+    "suite2_sphere_8seed.json": {
+      "bytes": 33573,
+      "sha256": "70a367eac9cba58ac0157e7b6bf6e1ad1d648798ff0f1da53308f4653acd7682"
     },
     "suite3_mips.json": {
-      "bytes": 46392,
-      "sha256": "132a095a5e948430046fb66fa900857c75144c9e71b6bdb5c67222036934fd39"
+      "bytes": 63163,
+      "sha256": "4f0243453d19f2da1e3e9a83800c91640982ccc26344665d07d1ca3a541e8cc7"
     }
   }
 }

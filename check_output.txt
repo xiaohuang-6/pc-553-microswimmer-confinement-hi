@@ -1,15 +1,17 @@
-PC-553 INDEPENDENT VERIFIER: PASS
-Manifest files verified: 7/7 | solve.cpp=844b69baa81f6a70 | solve_fixed.cpp=90b5d0b23f886832
+PC-553 INDEPENDENT VERIFIER (rev1): PASS
+Manifest files verified: 8/8 | solve.cpp=844b69baa81f6a70 | solve_fixed.cpp=5aa772b532621b06
 Archive audit: 512 replicas, 512 unique parameter points, ac(0.01) min=0.998205 mean=0.999468 (bare=0.999800)
 Archive scr=9 S(k_min): s=+1.0 16.4667, s=-0.5 2.6660, s=0.0 1.7480 | scr=0.33 s=+1.0 2.4267 | S(160)/S(80)=2.0394
 Archive bugs: neutral sphere p/sqrt(pi/4N) N=80 1.703x N=160 1.632x | asp=4 phi=0.47 s=0 jam S=0.0555 (scr=0.33), 0.1330 (scr=9)
-PDE checks: DBTable B=4.04e-11 Bp=1.98e-10 | max|div_DB|=1.60e-16 | max_FD_err=1.01e-08 | Hele-Shaw err=2.65e-16 omega/E=0.00e+00
+PDE checks: DBTable B=4.04e-11 Bp=2.23e-10 | max|div_DB|=1.60e-16 | max_FD_err=9.94e-09 | Hele-Shaw err=2.65e-16 omega/E=3.31e-16
 Orig div/(v/R) at R=3: lam=0.33 -9.8000, lam=9 -1.1333 | 2D Stokes err=4.09e-06 | det O(dt) ratios=[2.0558, 2.1127, 2.2509]
-Suite 1 ablation (216 runs): asp=1 st=+1 S 8.34->1.12 (7.43x), Q 0.738->0.105 (7.06x)
-Suite 1 fix_abs/DB: asp=2 st=-0.5 Q 0.345->0.040 (8.54x) | asp=2 st=+1 S 25.43->1.78 (14.26x) | DB asp=1 Dr boost st=+1 7.12x, st=-1 5.77x, Deff drop 6.64x
-Suite 2 confinement (216 runs): asp=2 st=-0.5 Q [0.64, 0.239, 0.157, 0.137, 0.133] (4.83x drop), Deff drop 13.42x | Hele-Shaw puller/pusher Q asym=2.07x (|s|=0.5), 2.29x (|s|=1.0)
-Suite 2 resonance & dt: asp=1 st=+1 Dr_eff peak=0.2197 & S_min=0.495 at lam=1.0 | dt_conv Q=0.689 vs 0.688, Dr=0.1472 vs 0.1458
-Suite 3 MIPS (76 runs): passive S=0.116 | dry FSS N=80..256 S=[1.57, 2.3, 3.55, 8.52] (73.7x passive)
-Suite 3 HI suppression (N=120): dry=2.30 vs neutral_pd=1.15, pusher(0.33/9)=0.57/1.36, puller(0.33/9)=1.52/1.43
-Suite 3 coll_dip diagnostic: lam=9 S=8.92 (rot0=10.16, Dr ratio=7.03x), lam=0.33 S=3.79
+Suite 1 ablation (216 runs): asp=1 st=+1 S 9.72->1.30 (7.49x), Q 0.762->0.105 (7.29x)
+Suite 1 fix_abs/DB: asp=2 st=-0.5 Q 0.350->0.043 (8.20x) | asp=2 st=+1 S 26.98->1.66 (16.23x) | DB asp=1 Dr_mo(1/e): p=0 0.0197, st=+1 0.2812 (0.2871, 14.26x), st=-1 0.3286 (0.3454, 16.66x), Deff drop 6.61x
+Suite 2 confinement (216 runs): asp=2 st=-0.5 Q [0.695, 0.21, 0.165, 0.14, 0.131] (5.32x drop), Deff drop 15.54x | Hele-Shaw puller/pusher Q asym=2.50x (|s|=0.5), 2.48x (|s|=1.0)
+Suite 2 sphere Dr_eff monotonic (no lam=1 peak, +40 fresh seeds): 8-seed dr_mo=[0.056, 0.301, 0.46, 0.512, 0.531], dr_1e=[0.057, 0.309, 0.483, 0.542, 0.564] | S_min at lam=1: 0.534 (4-seed), 0.556 (8-seed)
+Suite 2 sphere weak-conf S > dry (phi=0.47): dry=1.59 vs lam=9 1.67-2.28, lam=100 1.65-2.34
+Suite 2 dt_conv (dt=0.01 vs 0.005): HS Q=0.680 vs 0.688 | lam=9 st=-0.5 Dr_mo=0.1985 vs 0.1976, st=+0.5 Dr_mo=0.2684 vs 0.2690
+Suite 3 MIPS (76 runs): passive S=0.124 | dry FSS N=80..256 S=[1.65, 2.69, 4.23, 7.38] (59.3x passive)
+Suite 3 HI suppression (N=120, phi=0.55): dry=2.69 vs neutral_pd=1.17, pusher(0.33/9)=0.52/1.34, puller(0.33/9)=1.36/1.32 | lam=9 Dr_mo(1/e): pu=0.5809(0.6284, 58.8x), pl=0.6003(0.6553, 60.8x)
+Suite 3 coll_dip diagnostic: lam=9 S=7.45 (rot0=10.59, Dr_mo 0.0100->0.0866, 8.69x, 1/e=0.1014), lam=0.33 S=3.56
 STATUS: PASS
